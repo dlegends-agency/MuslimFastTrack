@@ -1,3 +1,4 @@
+import { openCookieSettings } from './CookieBanner'
 import { Link } from 'react-router-dom'
 import './Footer.css'
 
@@ -94,6 +95,11 @@ export default function Footer() {
               </svg>
             </a>
           </div>
+          <p>
+            <button type="button" className="footer-cookie-settings" onClick={openCookieSettings}>
+              Cookie settings
+            </button>
+          </p>
           <p>
             &copy; {new Date().getFullYear()} Digital Legends · RamadanFastTrack.
             All rights reserved.
