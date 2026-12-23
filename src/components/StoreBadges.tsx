@@ -23,7 +23,6 @@ export default function StoreBadges({ className = '' }: { className?: string }) 
           key={badge.label}
           href={badge.href}
           className="store-badge"
-          aria-label={badge.label}
           target="_blank"
           rel="noopener noreferrer"
         >

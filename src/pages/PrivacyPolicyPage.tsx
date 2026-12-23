@@ -1,3 +1,4 @@
+import AppDataDisclosure from '../components/AppDataDisclosure'
 import { Link } from 'react-router-dom'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
@@ -28,7 +29,7 @@ export default function PrivacyPolicyPage() {
         <section className="legal-hero">
           <div className="container">
             <h1>Privacy Policy</h1>
-            <p className="legal-updated">Updated: August 7, 2026</p>
+            <p className="legal-updated">Updated: December 22, 2026</p>
           </div>
         </section>
 
@@ -184,58 +185,8 @@ export default function PrivacyPolicyPage() {
               </li>
             </ul>
 
-            <h2>Data Retention</h2>
-            <p>
-              We retain information only as long as needed for the purposes
-              described in this policy:
-            </p>
-            <ul>
-              <li>
-                <strong>On-device App data</strong> (fasting logs, notes,
-                preferences, and similar content) remains on your device until
-                you delete it in the App, clear app storage, or uninstall the App
-              </li>
-              <li>
-                <strong>Support communications</strong> are retained for up to 24
-                months after the last message, unless a longer period is required
-                to resolve a dispute or comply with law
-              </li>
-              <li>
-                <strong>Purchase and subscription records</strong> are retained
-                as required for accounting, tax, fraud prevention, and store
-                platform rules
-              </li>
-              <li>
-                <strong>Technical logs and diagnostics</strong> are typically
-                retained for up to 12 months, then deleted or anonymized
-              </li>
-            </ul>
-            <p>
-              If we do not store a particular category of personal data on our
-              servers, that data is not retained by Digital Legends beyond what
-              remains on your device or with the relevant platform partner.
-            </p>
+            <AppDataDisclosure />
 
-            <h2>Data Deletion</h2>
-            <p>
-              You can request deletion of personal data associated with your use
-              of the Service at any time.
-            </p>
-            <h3>How to delete data yourself</h3>
-            <ul>
-              <li>
-                Delete or clear entries inside the App where available (logs,
-                notes, reminders, and similar content)
-              </li>
-              <li>
-                Uninstall the App or clear the App&apos;s local storage to remove
-                on-device data from that device
-              </li>
-              <li>
-                Manage or cancel subscriptions in your Google Play or Apple ID
-                account settings
-              </li>
-            </ul>
             <h3>How to submit a deletion request to us</h3>
             <p>
               Email{' '}
