@@ -4,10 +4,11 @@ import Footer from '../components/Footer'
 import PageMeta from '../components/PageMeta'
 import { pageMeta } from '../data/pageMeta'
 import { webPageSchema } from '../data/schema'
+import { SITE_URL } from '../data/site'
 import './LegalPage.css'
 
 const CONTACT_EMAIL = 'team@digitallegendsagency.com'
-const WEBSITE_URL = 'https://ramadan.autophagytools.com'
+const WEBSITE_URL = SITE_URL
 
 export default function TermsConditionsPage() {
   return (
@@ -213,7 +214,7 @@ export default function TermsConditionsPage() {
                 </a>
               </li>
               <li>
-                Contact page: <Link to="/contact">ramadan.autophagytools.com/contact</Link>
+                Contact page: <Link to="/contact">muslimfast.com/contact</Link>
               </li>
               <li>
                 Mail: 2451 La Salle Ave, Niagara Falls, NY 14301-1417, United
