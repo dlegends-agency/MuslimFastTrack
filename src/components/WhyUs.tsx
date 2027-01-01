@@ -52,8 +52,9 @@ export default function WhyUs() {
         />
         <ScrollReveal className="section-header" delay={100}>
           <p className="section-subtitle section-subtitle--light">
-            The Muslim fasting tracker that also shows when autophagy may start —
-            so every fast has spiritual purpose and bodily clarity.
+            It feels like most apps force a choice between prayer times and
+            fasting science. When you <em>open one calm tracker</em> before
+            dawn, you keep both — and <em>feel present for every prayer</em>.
           </p>
         </ScrollReveal>
 

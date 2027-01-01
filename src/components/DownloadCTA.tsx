@@ -10,11 +10,13 @@ export default function DownloadCTA() {
           <p className="download-arabic" lang="ar" dir="rtl">تقبّل الله صيامكم</p>
           <span className="section-label">Start tracking today</span>
           <h2 className="section-title">
-            Download the Ramadan fasting &amp; autophagy tracker.
+            Stop guessing the clock. <em>Start your next fast prepared.</em>
           </h2>
           <p className="section-subtitle">
-            Suhoor alerts, Iftar countdowns, prayer times, and a personalized
-            autophagy timeline — in one calm Muslim fasting app.
+            Picture the quiet kitchen light before Fajr, the gentle chime before
+            Maghrib, and a clear timeline showing when fat burning and autophagy
+            begin. Worship stays first. Tap below and{' '}
+            <em>make this Ramadan your steadiest yet</em>.
           </p>
           <StoreBadges />
         </ScrollReveal>

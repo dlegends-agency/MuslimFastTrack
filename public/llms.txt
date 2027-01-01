@@ -1,0 +1,22 @@
+# RamadanFastTrack (MuslimFastTrack)
+
+> RamadanFastTrack is a Muslim Ramadan fasting and autophagy tracker operated by Digital Legends. It pairs location-aware Suhoor, Iftar, and daily prayer schedules with educational autophagy timelines.
+
+## Apps & Official Links
+- Website: https://muslimfast.com/
+- Google Play (Muslim Fasting Tracker): https://play.google.com/store/apps/details?id=com.digitallegends.autophagyramadan
+- Apple App Store (Ramadan Fasting Tracker): https://apps.apple.com/app/ramadan-fasting-tracker/id6753986213
+- Facebook: https://www.facebook.com/ramadanfasttrack
+- Support & Privacy Contact: team@digitallegendsagency.com
+
+## Key Pages
+- Home (`https://muslimfast.com/`): Product overview, Fajr-to-Maghrib timeline, features, FAQs, and app store links.
+- Ramadan Fasting & Autophagy Calculator (`https://muslimfast.com/autophagy-calculator`): Free no-signup estimator for daily Ramadan fasting duration, fat-burning transition, and estimated autophagy window from Suhoor/Fajr and Maghrib/Iftar times.
+- Blog (`https://muslimfast.com/blog`): Guides on Suhoor nutrition, autophagy science, prayer-time calculation accuracy, hydration between Maghrib and Suhoor, family Ramadan routines, and traveling during Ramadan.
+- Contact (`https://muslimfast.com/contact`): Support channels and legal contact.
+- Privacy Policy (`https://muslimfast.com/privacy-policy`): App and website data disclosures (Render backend, Google/Apple Sign-In, Firebase Cloud Messaging, Gmail API, RevenueCat, Google Gemini 2.5 Flash, Meta Conversions API/SDK, Google AdMob, optional GA4/Meta Pixel gated by cookie consent).
+- Terms & Conditions (`https://muslimfast.com/terms-and-conditions`): Terms of service and religious/medical disclaimers.
+
+## Important Notes
+- Educational estimates only: Autophagy timelines and calculator outputs are educational estimates, not medical advice. Speak with a qualified healthcare professional before fasting if you have medical conditions, are pregnant, nursing, or under 18.
+- Worship guidance: Prayer and fasting times are convenience estimates. Always follow your local mosque or trusted scholar when community timings differ.

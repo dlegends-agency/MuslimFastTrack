@@ -192,6 +192,36 @@ export function contactSchema(): JsonLd {
   )
 }
 
+export function toolPageSchema(opts: {
+  path: string
+  name: string
+  description: string
+}): JsonLd {
+  return wrap(
+    {
+      '@type': 'WebApplication',
+      '@id': `${absoluteUrl(opts.path)}#tool`,
+      name: opts.name,
+      description: opts.description,
+      url: absoluteUrl(opts.path),
+      applicationCategory: 'HealthApplication',
+      operatingSystem: 'Web',
+      isAccessibleForFree: true,
+      offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'USD',
+      },
+      publisher: { '@id': `${SITE_URL}/#organization` },
+      isPartOf: { '@id': `${SITE_URL}/#website` },
+    },
+    breadcrumb([
+      { name: 'Home', path: '/' },
+      { name: opts.name, path: opts.path },
+    ]),
+  )
+}
+
 export function webPageSchema(opts: {
   path: string
   name: string

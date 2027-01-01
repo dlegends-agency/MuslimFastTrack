@@ -37,11 +37,13 @@ export default function Hero() {
           <span />
         </div>
         <h1 className="hero-title">
-          Ramadan fasting tracker with autophagy insight.
+          Never miss Suhoor. See when Ramadan healing begins.
         </h1>
         <p className="hero-subtitle">
-          Track Suhoor, Iftar, and prayer times — plus see when cellular healing
-          likely begins during your fast. Faith first. Science clear.
+          Waking past Fajr with a dry throat and crashing at 3pm drains your
+          worship. Here is the quiet relief: <em>picture a calmer Ramadan</em>{' '}
+          as you <em>track Suhoor, Maghrib, and autophagy hours</em> in one
+          place. Faith first. Science clear.
         </p>
         <div className="hero-actions">
           <StoreBadges />

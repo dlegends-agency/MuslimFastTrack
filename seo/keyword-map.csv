@@ -1,0 +1,26 @@
+query,intent,monthly_volume,difficulty,target_url,status,current_position,last_checked
+ramadan fasting tracker app,commercial,high,medium,/,live,,2026-12-31
+muslim fasting tracker,commercial,medium,medium,/,live,,2026-12-31
+ramadan autophagy tracker,commercial,medium,low,/,live,,2026-12-31
+ramadan fasting and autophagy calculator,transactional,medium,low,/autophagy-calculator,live,,2026-12-31
+when does autophagy start during ramadan,informational,medium,low,/autophagy-calculator,live,,2026-12-31
+ramadan fasting blog,informational,low,low,/blog,live,,2026-12-31
+what to eat for suhoor to stay full,informational,high,medium,/blog/suhoor-that-sustains,live,,2026-12-31
+autophagy during ramadan,informational,medium,low,/blog/autophagy-explained,live,,2026-12-31
+ramadan prayer and iftar times accuracy,informational,medium,medium,/blog/prayer-times-accuracy,live,,2026-12-31
+hydration between maghrib and suhoor,informational,medium,low,/blog/hydration-between-maghrib-and-suhoor,live,,2026-12-31
+ramadan routine with kids,informational,medium,low,/blog/calm-ramadan-routine-with-kids,live,,2026-12-31
+traveling during ramadan fasting rules,informational,medium,medium,/blog/traveling-during-ramadan,live,,2026-12-31
+ramadan 2027 dates and calendar,informational,high,medium,/ramadan-2027-calendar,gap,,2026-12-31
+suhoor and iftar schedule 2027,informational,high,medium,/ramadan-2027-calendar,gap,,2026-12-31
+sunnah fasting monday thursday tracker,commercial,medium,low,/sunnah-fasting-tracker,gap,,2026-12-31
+qada makeup fasts tracker app,commercial,medium,low,/qada-fasting-tracker,gap,,2026-12-31
+ramadanfasttrack vs muslim pro,comparison,medium,low,/vs/muslim-pro,gap,,2026-12-31
+ramadanfasttrack vs pillars app,comparison,low,low,/vs/pillars,gap,,2026-12-31
+best ad free ramadan app,commercial,medium,medium,/alternatives/muslim-pro,gap,,2026-12-31
+shawwal 6 days fasting tracker,informational,medium,low,/blog/shawwal-six-days-fasting,gap,,2026-12-31
+ayyam al beed white days calendar 2027,informational,medium,low,/sunnah-fasting-tracker,gap,,2026-12-31
+how many hours is ramadan fast,informational,high,medium,/autophagy-calculator,live,,2026-12-31
+ramadan dry fasting autophagy benefits,informational,medium,low,/blog/autophagy-explained,live,,2026-12-31
+suhoor meal plan protein hydration,informational,medium,low,/blog/suhoor-that-sustains,live,,2026-12-31
+break fast dates and water iftar,informational,medium,low,/blog/hydration-between-maghrib-and-suhoor,live,,2026-12-31

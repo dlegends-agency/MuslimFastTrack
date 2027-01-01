@@ -96,8 +96,14 @@ export default function BlogPostPage() {
             })}
 
             <p className="blog-post-cta">
-              Track Suhoor, Iftar, and autophagy insight in one place.{' '}
-              <Link to="/#download">Download RamadanFastTrack</Link>
+              <strong>Health &amp; worship note:</strong> Educational guidance
+              only, not medical advice — talk to your doctor before fasting if
+              you have diabetes, another medical condition, are pregnant or
+              nursing, or are under 18. Ready to put this into practice?{' '}
+              <Link to="/autophagy-calculator">
+                Estimate your Ramadan fasting window
+              </Link>{' '}
+              or <Link to="/#download">download RamadanFastTrack</Link>.
             </p>
           </div>
 
