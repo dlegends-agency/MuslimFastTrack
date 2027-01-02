@@ -1,5 +1,6 @@
 import { faqs } from './faqs'
 import { blogPosts } from './blogPosts'
+import { ramadanCalendarFaqs } from './ramadan2027'
 import {
   APP_STORE_URL,
   CONTACT_EMAIL,
@@ -192,6 +193,36 @@ export function contactSchema(): JsonLd {
   )
 }
 
+export function toolPageSchema(opts: {
+  path: string
+  name: string
+  description: string
+}): JsonLd {
+  return wrap(
+    {
+      '@type': 'WebApplication',
+      '@id': `${absoluteUrl(opts.path)}#tool`,
+      name: opts.name,
+      description: opts.description,
+      url: absoluteUrl(opts.path),
+      applicationCategory: 'HealthApplication',
+      operatingSystem: 'Web',
+      isAccessibleForFree: true,
+      offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'USD',
+      },
+      publisher: { '@id': `${SITE_URL}/#organization` },
+      isPartOf: { '@id': `${SITE_URL}/#website` },
+    },
+    breadcrumb([
+      { name: 'Home', path: '/' },
+      { name: opts.name, path: opts.path },
+    ]),
+  )
+}
+
 export function webPageSchema(opts: {
   path: string
   name: string
@@ -209,6 +240,39 @@ export function webPageSchema(opts: {
     breadcrumb([
       { name: 'Home', path: '/' },
       { name: opts.name, path: opts.path },
+    ]),
+  )
+}
+
+export function ramadanCalendarSchema(): JsonLd {
+  const path = '/ramadan-2027-calendar'
+  const url = absoluteUrl(path)
+  return wrap(
+    {
+      '@type': 'WebPage',
+      '@id': `${url}#webpage`,
+      name: 'Ramadan 2027 Calendar & White Days',
+      description:
+        'Projected 30-day Ramadan 1448 AH calendar, Eid al-Fitr dates, and 2027 White Days (Ayyam al-Beed) Sunnah fasting schedule.',
+      url,
+      isPartOf: { '@id': `${SITE_URL}/#website` },
+      publisher: { '@id': `${SITE_URL}/#organization` },
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${url}#faq`,
+      mainEntity: ramadanCalendarFaqs.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.a,
+        },
+      })),
+    },
+    breadcrumb([
+      { name: 'Home', path: '/' },
+      { name: 'Ramadan 2027 Calendar', path },
     ]),
   )
 }

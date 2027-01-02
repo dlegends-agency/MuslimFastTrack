@@ -6,6 +6,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://muslimfast.com/autophagy-calculator</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://muslimfast.com/ramadan-2027-calendar</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://muslimfast.com/blog</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

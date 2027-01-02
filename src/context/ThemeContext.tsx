@@ -2,6 +2,7 @@ import {
   createContext,
   useContext,
   useEffect,
+  useRef,
   useState,
   type ReactNode,
 } from 'react'
@@ -17,13 +18,22 @@ type ThemeContextValue = {
 const ThemeContext = createContext<ThemeContextValue | null>(null)
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
-  const [theme, setTheme] = useState<Theme>(() => {
-    if (typeof window === 'undefined') return 'dark'
-    const stored = localStorage.getItem('theme')
-    return stored === 'light' || stored === 'dark' ? stored : 'dark'
-  })
+  const [theme, setTheme] = useState<Theme>('dark')
+  const syncedRef = useRef(false)
 
   useEffect(() => {
+    const stored = localStorage.getItem('theme')
+    if (stored === 'light' || stored === 'dark') {
+      document.documentElement.setAttribute('data-theme', stored)
+      setTheme(stored)
+    } else {
+      document.documentElement.setAttribute('data-theme', 'dark')
+    }
+    syncedRef.current = true
+  }, [])
+
+  useEffect(() => {
+    if (!syncedRef.current) return
     document.documentElement.setAttribute('data-theme', theme)
     localStorage.setItem('theme', theme)
   }, [theme])

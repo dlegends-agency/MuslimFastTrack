@@ -49,7 +49,12 @@ export default function BlogPage() {
           </div>
 
           <p className="blog-footer-note">
-            Want updates when new posts drop? Follow us on{' '}
+            Planning ahead? Check the{' '}
+            <Link to="/ramadan-2027-calendar">2027 Ramadan &amp; White Days calendar</Link>
+            {' · '}
+            <Link to="/autophagy-calculator">Autophagy calculator</Link>
+            {' · '}
+            Follow us on{' '}
             <a
               href="https://www.facebook.com/ramadanfasttrack"
               target="_blank"

@@ -6,6 +6,8 @@ import './Header.css'
 const navLinks: { label: string; href?: string; to?: string }[] = [
   { label: 'Features', href: '/#features' },
   { label: 'Autophagy', href: '/#day-guide' },
+  { label: 'Calculator', to: '/autophagy-calculator' },
+  { label: '2027 Calendar', to: '/ramadan-2027-calendar' },
   { label: 'Why Us', href: '/#why-us' },
   { label: 'FAQ', href: '/#faq' },
   { label: 'Blog', to: '/blog' },

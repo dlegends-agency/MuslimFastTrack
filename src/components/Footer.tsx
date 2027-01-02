@@ -7,10 +7,12 @@ const FACEBOOK_URL = 'https://www.facebook.com/ramadanfasttrack'
 const footerLinks = {
   app: [
     { label: 'Fasting Tracker', href: '/#features' },
-    { label: 'Autophagy Tracker', href: '/#day-guide' },
+    { label: 'Autophagy Timeline', href: '/#day-guide' },
+    { label: 'Autophagy Calculator', to: '/autophagy-calculator' },
     { label: 'Download App', href: '/#download' },
   ],
   explore: [
+    { label: '2027 Ramadan Calendar', to: '/ramadan-2027-calendar' },
     { label: 'Why Us', href: '/#why-us' },
     { label: 'FAQ', href: '/#faq' },
     { label: 'Blog', to: '/blog' },
