@@ -5,6 +5,7 @@ import {
   blogPostSchema,
   contactSchema,
   homeSchema,
+  ramadanCalendarSchema,
   toolPageSchema,
   webPageSchema,
   type JsonLd,
@@ -27,6 +28,7 @@ export function getPrerenderPaths(): string[] {
   return [
     '/',
     '/autophagy-calculator',
+    '/ramadan-2027-calendar',
     '/blog',
     ...Object.keys(blogPageMeta).map((slug) => `/blog/${slug}`),
     '/contact',
@@ -83,6 +85,12 @@ export function getRouteHead(pathname: string): RouteHead {
         name: 'Ramadan Fasting & Autophagy Calculator',
         description: pageMeta.calculator.description,
       }),
+    })
+  }
+  if (clean === '/ramadan-2027-calendar') {
+    return makeHead({
+      ...pageMeta.ramadanCalendar,
+      jsonLd: ramadanCalendarSchema(),
     })
   }
   if (clean === '/blog') {

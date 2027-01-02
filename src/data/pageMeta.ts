@@ -21,6 +21,12 @@ export const pageMeta = {
       'Wondering when cellular cleanup begins between Fajr and Maghrib? Enter Suhoor and Iftar times to preview your fasting stages and plan your fast.',
     path: '/autophagy-calculator',
   },
+  ramadanCalendar: {
+    title: 'Ramadan 2027 Calendar & White Days | RamadanFastTrack',
+    description:
+      'Ramadan 2027 starts around Feb 8 (1448 AH). Check the 30-day Ramadan, Eid, and White Days calendar, shift dates for your mosque, and prepare your fast calmly.',
+    path: '/ramadan-2027-calendar',
+  },
   blog: {
     title: 'Ramadan Fasting & Autophagy Blog | RamadanFastTrack',
     description:

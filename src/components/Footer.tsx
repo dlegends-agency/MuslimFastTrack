@@ -12,6 +12,7 @@ const footerLinks = {
     { label: 'Download App', href: '/#download' },
   ],
   explore: [
+    { label: '2027 Ramadan Calendar', to: '/ramadan-2027-calendar' },
     { label: 'Why Us', href: '/#why-us' },
     { label: 'FAQ', href: '/#faq' },
     { label: 'Blog', to: '/blog' },

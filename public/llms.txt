@@ -12,6 +12,7 @@
 ## Key Pages
 - Home (`https://muslimfast.com/`): Product overview, Fajr-to-Maghrib timeline, features, FAQs, and app store links.
 - Ramadan Fasting & Autophagy Calculator (`https://muslimfast.com/autophagy-calculator`): Free no-signup estimator for daily Ramadan fasting duration, fat-burning transition, and estimated autophagy window from Suhoor/Fajr and Maghrib/Iftar times.
+- Ramadan 2027 Calendar & Sunnah Fasting Dates (`https://muslimfast.com/ramadan-2027-calendar`): Interactive moon-sighting-shiftable 30-day Ramadan 1448 AH calendar (projected Feb 8 – Mar 9/10, 2027), Last 10 Nights, Eid al-Fitr, Day of Arafah, Ashura, and 2027 White Days (Ayyam al-Beed) schedule.
 - Blog (`https://muslimfast.com/blog`): Guides on Suhoor nutrition, autophagy science, prayer-time calculation accuracy, hydration between Maghrib and Suhoor, family Ramadan routines, and traveling during Ramadan.
 - Contact (`https://muslimfast.com/contact`): Support channels and legal contact.
 - Privacy Policy (`https://muslimfast.com/privacy-policy`): App and website data disclosures (Render backend, Google/Apple Sign-In, Firebase Cloud Messaging, Gmail API, RevenueCat, Google Gemini 2.5 Flash, Meta Conversions API/SDK, Google AdMob, optional GA4/Meta Pixel gated by cookie consent).

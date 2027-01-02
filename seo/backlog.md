@@ -11,9 +11,9 @@ Ordered by expected app installs & organic capture per hour of work.
 3. **[SHIPPED PR #3] Free Ramadan Fasting & Autophagy Window Calculator + blog health disclaimer & cross-links**
    - Query: `ramadan fasting and autophagy calculator`, `when does autophagy start during ramadan`
    - Change: Built `/autophagy-calculator` (`src/pages/CalculatorPage.tsx`) with no-signup calculation, medical disclaimer, and cross-links from Header, Footer, DayTimeline, and BlogPostPage.
-4. **[HIGH] Publish 2027 Ramadan & Sunnah Fasting Calendar (`/ramadan-2027-calendar`)**
-   - Query: `ramadan 2027 dates and calendar`, `ayyam al beed white days calendar 2027`
-   - Change: Build 2027 Hijri 1448 Ramadan & Sunnah (Monday/Thursday, White Days, Shawwal, Arafah) calendar page with moon-sighting caveat and mosque-first note.
+4. **[SHIPPED PR #3] Publish 2027 Ramadan & Sunnah Fasting Calendar (`/ramadan-2027-calendar`)**
+   - Query: `ramadan 2027 dates and calendar`, `suhoor and iftar schedule 2027`, `ayyam al beed white days calendar 2027`
+   - Change: Built interactive moon-sighting-shiftable 30-day Ramadan 1448 AH calendar, 2027 key dates (Eid al-Fitr, Arafah, Ashura), full 12-month White Days table, `FAQPage` schema, sitemap/llms.txt entries, and internal links from Header, Footer, CalculatorPage, BlogPage, and BlogPostPage.
 5. **[HIGH] Refresh `hero-phones.png` & `download-devices.png` for 2027**
    - Query: conversion rate on `/`
    - Change: Current `hero-phones.png` displays 2026 Ramadan dates ("Feb 17, 2026 - March 19, 2026"). Replace with 2027 app screenshot and convert oversized 2MB PNGs in `public/images/` to optimized WebP/compressed assets.

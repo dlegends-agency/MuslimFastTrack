@@ -214,6 +214,8 @@ export default function CalculatorPage() {
                 RamadanFastTrack — free on iOS and Android.
               </p>
               <p className="calc-links">
+                <Link to="/ramadan-2027-calendar">2027 Ramadan &amp; White Days calendar</Link>
+                {' · '}
                 <Link to="/blog/autophagy-explained">How autophagy works in Ramadan</Link>
                 {' · '}
                 <Link to="/blog/suhoor-that-sustains">What to eat at Suhoor</Link>

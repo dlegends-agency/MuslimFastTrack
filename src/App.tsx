@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import HomePage from './pages/HomePage'
 import CalculatorPage from './pages/CalculatorPage'
+import RamadanCalendarPage from './pages/RamadanCalendarPage'
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage'
 import TermsConditionsPage from './pages/TermsConditionsPage'
 import ContactPage from './pages/ContactPage'
@@ -15,6 +16,8 @@ export function AppRoutes() {
       <Route path="/" element={<HomePage />} />
       <Route path="/autophagy-calculator" element={<CalculatorPage />} />
       <Route path="/autophagy-calculator/" element={<CalculatorPage />} />
+      <Route path="/ramadan-2027-calendar" element={<RamadanCalendarPage />} />
+      <Route path="/ramadan-2027-calendar/" element={<RamadanCalendarPage />} />
       <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
       <Route path="/privacy-policy/" element={<PrivacyPolicyPage />} />
       <Route path="/terms-and-conditions" element={<TermsConditionsPage />} />
